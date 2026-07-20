@@ -1,0 +1,26 @@
+[
+  {
+    "plantId": "PLANT-A",
+    "name": "Plant A",
+    "location": "Detroit Industrial Campus",
+    "activeMachines": 35,
+    "healthScore": 88,
+    "criticalAlertsCount": 3
+  },
+  {
+    "plantId": "PLANT-B",
+    "name": "Plant B",
+    "location": "Stuttgart Heavy Plant",
+    "activeMachines": 35,
+    "healthScore": 82,
+    "criticalAlertsCount": 4
+  },
+  {
+    "plantId": "PLANT-C",
+    "name": "Plant C",
+    "location": "Yokohama High-Tech Manufacturing",
+    "activeMachines": 30,
+    "healthScore": 91,
+    "criticalAlertsCount": 2
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "TaskPilot AI",
+  "description": "An agentic AI Chief of Staff and Explainable Decision platform for software engineers that unifies and prioritizes tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

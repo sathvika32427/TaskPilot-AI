@@ -1,0 +1,302 @@
+[
+  {
+    "handoverId": "HO-7001",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Marcus Vance",
+    "incomingEngineer": "Elena Rostova",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on Hydraulic Pump Unit #1.",
+    "openIssuesCount": 4,
+    "timestamp": "2026-07-20T13:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7002",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Elena Rostova",
+    "incomingEngineer": "Devon Miller",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on Bearing Assembly #1.",
+    "openIssuesCount": 2,
+    "timestamp": "2026-07-20T09:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7003",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Devon Miller",
+    "incomingEngineer": "Sarah Jenkins",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on 6-Axis Robot Arm #2.",
+    "openIssuesCount": 2,
+    "timestamp": "2026-07-20T05:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7004",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Sarah Jenkins",
+    "incomingEngineer": "Vikram Patel",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on 5-Axis CNC Spindle #2.",
+    "openIssuesCount": 2,
+    "timestamp": "2026-07-20T01:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7005",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Vikram Patel",
+    "incomingEngineer": "Hans Weber",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on High Pressure Boiler #2.",
+    "openIssuesCount": 1,
+    "timestamp": "2026-07-19T21:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7006",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Hans Weber",
+    "incomingEngineer": "Chen Wei",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on Rotary Screw Compressor #3.",
+    "openIssuesCount": 4,
+    "timestamp": "2026-07-19T17:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7007",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Chen Wei",
+    "incomingEngineer": "Carlos Mendez",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on Electric Forklift #3.",
+    "openIssuesCount": 2,
+    "timestamp": "2026-07-19T13:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7008",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Carlos Mendez",
+    "incomingEngineer": "Aisha Khan",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on HVAC Chilled Water Filter #3.",
+    "openIssuesCount": 3,
+    "timestamp": "2026-07-19T09:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7009",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Aisha Khan",
+    "incomingEngineer": "Liam O'Connor",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on Diesel Backup Generator #4.",
+    "openIssuesCount": 2,
+    "timestamp": "2026-07-19T05:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7010",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Liam O'Connor",
+    "incomingEngineer": "Kavita Rao",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on Injection Molding Press #4.",
+    "openIssuesCount": 4,
+    "timestamp": "2026-07-19T01:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7011",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Kavita Rao",
+    "incomingEngineer": "Tariq Al-Mansoor",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on Stamping Press Feed #4.",
+    "openIssuesCount": 1,
+    "timestamp": "2026-07-18T21:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7012",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Tariq Al-Mansoor",
+    "incomingEngineer": "Rachel Adams",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on Welding Cell Power Unit #5.",
+    "openIssuesCount": 4,
+    "timestamp": "2026-07-18T17:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7013",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Rachel Adams",
+    "incomingEngineer": "Dmitri Volkov",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on Thermal Treatment Oven #5.",
+    "openIssuesCount": 1,
+    "timestamp": "2026-07-18T13:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7014",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Dmitri Volkov",
+    "incomingEngineer": "Sophie Martin",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on Pneumatic Cylinder Station #5.",
+    "openIssuesCount": 4,
+    "timestamp": "2026-07-18T09:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7015",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Sophie Martin",
+    "incomingEngineer": "Marcus Vance",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on Conveyor Belt Motor #6.",
+    "openIssuesCount": 3,
+    "timestamp": "2026-07-18T05:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7016",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Marcus Vance",
+    "incomingEngineer": "Elena Rostova",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on Hydraulic Pump Unit #6.",
+    "openIssuesCount": 1,
+    "timestamp": "2026-07-18T01:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7017",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Elena Rostova",
+    "incomingEngineer": "Devon Miller",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on Bearing Assembly #6.",
+    "openIssuesCount": 4,
+    "timestamp": "2026-07-17T21:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7018",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Devon Miller",
+    "incomingEngineer": "Sarah Jenkins",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on 6-Axis Robot Arm #7.",
+    "openIssuesCount": 3,
+    "timestamp": "2026-07-17T17:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7019",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Sarah Jenkins",
+    "incomingEngineer": "Vikram Patel",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on 5-Axis CNC Spindle #7.",
+    "openIssuesCount": 3,
+    "timestamp": "2026-07-17T13:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7020",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Vikram Patel",
+    "incomingEngineer": "Hans Weber",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on High Pressure Boiler #7.",
+    "openIssuesCount": 4,
+    "timestamp": "2026-07-17T09:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7021",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Hans Weber",
+    "incomingEngineer": "Chen Wei",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on Rotary Screw Compressor #8.",
+    "openIssuesCount": 1,
+    "timestamp": "2026-07-17T05:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7022",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Chen Wei",
+    "incomingEngineer": "Carlos Mendez",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on Electric Forklift #8.",
+    "openIssuesCount": 1,
+    "timestamp": "2026-07-17T01:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7023",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Carlos Mendez",
+    "incomingEngineer": "Aisha Khan",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on HVAC Chilled Water Filter #8.",
+    "openIssuesCount": 2,
+    "timestamp": "2026-07-16T21:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7024",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Aisha Khan",
+    "incomingEngineer": "Liam O'Connor",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on Diesel Backup Generator #9.",
+    "openIssuesCount": 2,
+    "timestamp": "2026-07-16T17:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7025",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Liam O'Connor",
+    "incomingEngineer": "Kavita Rao",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on Injection Molding Press #9.",
+    "openIssuesCount": 2,
+    "timestamp": "2026-07-16T13:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7026",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Kavita Rao",
+    "incomingEngineer": "Tariq Al-Mansoor",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on Stamping Press Feed #9.",
+    "openIssuesCount": 1,
+    "timestamp": "2026-07-16T09:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7027",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Tariq Al-Mansoor",
+    "incomingEngineer": "Rachel Adams",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on Welding Cell Power Unit #10.",
+    "openIssuesCount": 3,
+    "timestamp": "2026-07-16T05:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7028",
+    "plant": "Plant A",
+    "shift": "Morning to Evening",
+    "outgoingEngineer": "Rachel Adams",
+    "incomingEngineer": "Dmitri Volkov",
+    "summary": "Shift completed with 4 work orders closed in Plant A. Monitored elevated bearing vibration on Thermal Treatment Oven #10.",
+    "openIssuesCount": 4,
+    "timestamp": "2026-07-16T01:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7029",
+    "plant": "Plant B",
+    "shift": "Evening to Night",
+    "outgoingEngineer": "Dmitri Volkov",
+    "incomingEngineer": "Sophie Martin",
+    "summary": "Shift completed with 4 work orders closed in Plant B. Monitored elevated bearing vibration on Pneumatic Cylinder Station #10.",
+    "openIssuesCount": 3,
+    "timestamp": "2026-07-15T21:01:22.542Z"
+  },
+  {
+    "handoverId": "HO-7030",
+    "plant": "Plant C",
+    "shift": "Night to Morning",
+    "outgoingEngineer": "Sophie Martin",
+    "incomingEngineer": "Marcus Vance",
+    "summary": "Shift completed with 4 work orders closed in Plant C. Monitored elevated bearing vibration on Conveyor Belt Motor #11.",
+    "openIssuesCount": 2,
+    "timestamp": "2026-07-15T17:01:22.542Z"
+  }
+]

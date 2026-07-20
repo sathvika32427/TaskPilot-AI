@@ -1,0 +1,362 @@
+[
+  {
+    "noteId": "NOTE-4001",
+    "machine": "6-Axis Robot Arm #2",
+    "equipmentId": "EQ-004",
+    "operator": "Tom Bradley",
+    "note": "Observed unusual vibration from Conveyor C3 during evening shift.",
+    "timestamp": "2026-07-20T16:16:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4002",
+    "machine": "High Pressure Boiler #2",
+    "equipmentId": "EQ-006",
+    "operator": "Janice Wu",
+    "note": "Hydraulic pressure dropped suddenly when press engaged cycle 4.",
+    "timestamp": "2026-07-20T15:31:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4003",
+    "machine": "Electric Forklift #3",
+    "equipmentId": "EQ-008",
+    "operator": "Markus Schmidt",
+    "note": "Hearing high pitched whine from spindle bearing during heavy cutting pass.",
+    "timestamp": "2026-07-20T14:46:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4004",
+    "machine": "Diesel Backup Generator #4",
+    "equipmentId": "EQ-010",
+    "operator": "Sanjay Kumar",
+    "note": "Coolant temperature warning light flickered twice around 14:00.",
+    "timestamp": "2026-07-20T14:01:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4005",
+    "machine": "Stamping Press Feed #4",
+    "equipmentId": "EQ-012",
+    "operator": "Anna Kovalenko",
+    "note": "Robot arm Joint 3 jerked during rapid move sequence.",
+    "timestamp": "2026-07-20T13:16:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4006",
+    "machine": "Thermal Treatment Oven #5",
+    "equipmentId": "EQ-014",
+    "operator": "Tom Bradley",
+    "note": "Forklift #2 brake pedal feels soft, reported to shift lead.",
+    "timestamp": "2026-07-20T12:31:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4007",
+    "machine": "Conveyor Belt Motor #6",
+    "equipmentId": "EQ-016",
+    "operator": "Janice Wu",
+    "note": "Observed unusual vibration from Conveyor C3 during evening shift.",
+    "timestamp": "2026-07-20T11:46:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4008",
+    "machine": "Bearing Assembly #6",
+    "equipmentId": "EQ-018",
+    "operator": "Markus Schmidt",
+    "note": "Hydraulic pressure dropped suddenly when press engaged cycle 4.",
+    "timestamp": "2026-07-20T11:01:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4009",
+    "machine": "5-Axis CNC Spindle #7",
+    "equipmentId": "EQ-020",
+    "operator": "Sanjay Kumar",
+    "note": "Hearing high pitched whine from spindle bearing during heavy cutting pass.",
+    "timestamp": "2026-07-20T10:16:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4010",
+    "machine": "Rotary Screw Compressor #8",
+    "equipmentId": "EQ-022",
+    "operator": "Anna Kovalenko",
+    "note": "Coolant temperature warning light flickered twice around 14:00.",
+    "timestamp": "2026-07-20T09:31:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4011",
+    "machine": "HVAC Chilled Water Filter #8",
+    "equipmentId": "EQ-024",
+    "operator": "Tom Bradley",
+    "note": "Robot arm Joint 3 jerked during rapid move sequence.",
+    "timestamp": "2026-07-20T08:46:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4012",
+    "machine": "Injection Molding Press #9",
+    "equipmentId": "EQ-026",
+    "operator": "Janice Wu",
+    "note": "Forklift #2 brake pedal feels soft, reported to shift lead.",
+    "timestamp": "2026-07-20T08:01:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4013",
+    "machine": "Welding Cell Power Unit #10",
+    "equipmentId": "EQ-028",
+    "operator": "Markus Schmidt",
+    "note": "Observed unusual vibration from Conveyor C3 during evening shift.",
+    "timestamp": "2026-07-20T07:16:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4014",
+    "machine": "Pneumatic Cylinder Station #10",
+    "equipmentId": "EQ-030",
+    "operator": "Sanjay Kumar",
+    "note": "Hydraulic pressure dropped suddenly when press engaged cycle 4.",
+    "timestamp": "2026-07-20T06:31:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4015",
+    "machine": "Hydraulic Pump Unit #11",
+    "equipmentId": "EQ-032",
+    "operator": "Anna Kovalenko",
+    "note": "Hearing high pitched whine from spindle bearing during heavy cutting pass.",
+    "timestamp": "2026-07-20T05:46:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4016",
+    "machine": "6-Axis Robot Arm #12",
+    "equipmentId": "EQ-034",
+    "operator": "Tom Bradley",
+    "note": "Coolant temperature warning light flickered twice around 14:00.",
+    "timestamp": "2026-07-20T05:01:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4017",
+    "machine": "High Pressure Boiler #12",
+    "equipmentId": "EQ-036",
+    "operator": "Janice Wu",
+    "note": "Robot arm Joint 3 jerked during rapid move sequence.",
+    "timestamp": "2026-07-20T04:16:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4018",
+    "machine": "Electric Forklift #13",
+    "equipmentId": "EQ-038",
+    "operator": "Markus Schmidt",
+    "note": "Forklift #2 brake pedal feels soft, reported to shift lead.",
+    "timestamp": "2026-07-20T03:31:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4019",
+    "machine": "Diesel Backup Generator #14",
+    "equipmentId": "EQ-040",
+    "operator": "Sanjay Kumar",
+    "note": "Observed unusual vibration from Conveyor C3 during evening shift.",
+    "timestamp": "2026-07-20T02:46:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4020",
+    "machine": "Stamping Press Feed #14",
+    "equipmentId": "EQ-042",
+    "operator": "Anna Kovalenko",
+    "note": "Hydraulic pressure dropped suddenly when press engaged cycle 4.",
+    "timestamp": "2026-07-20T02:01:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4021",
+    "machine": "Thermal Treatment Oven #15",
+    "equipmentId": "EQ-044",
+    "operator": "Tom Bradley",
+    "note": "Hearing high pitched whine from spindle bearing during heavy cutting pass.",
+    "timestamp": "2026-07-20T01:16:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4022",
+    "machine": "Conveyor Belt Motor #16",
+    "equipmentId": "EQ-046",
+    "operator": "Janice Wu",
+    "note": "Coolant temperature warning light flickered twice around 14:00.",
+    "timestamp": "2026-07-20T00:31:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4023",
+    "machine": "Bearing Assembly #16",
+    "equipmentId": "EQ-048",
+    "operator": "Markus Schmidt",
+    "note": "Robot arm Joint 3 jerked during rapid move sequence.",
+    "timestamp": "2026-07-19T23:46:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4024",
+    "machine": "5-Axis CNC Spindle #17",
+    "equipmentId": "EQ-050",
+    "operator": "Sanjay Kumar",
+    "note": "Forklift #2 brake pedal feels soft, reported to shift lead.",
+    "timestamp": "2026-07-19T23:01:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4025",
+    "machine": "Rotary Screw Compressor #18",
+    "equipmentId": "EQ-052",
+    "operator": "Anna Kovalenko",
+    "note": "Observed unusual vibration from Conveyor C3 during evening shift.",
+    "timestamp": "2026-07-19T22:16:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4026",
+    "machine": "HVAC Chilled Water Filter #18",
+    "equipmentId": "EQ-054",
+    "operator": "Tom Bradley",
+    "note": "Hydraulic pressure dropped suddenly when press engaged cycle 4.",
+    "timestamp": "2026-07-19T21:31:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4027",
+    "machine": "Injection Molding Press #19",
+    "equipmentId": "EQ-056",
+    "operator": "Janice Wu",
+    "note": "Hearing high pitched whine from spindle bearing during heavy cutting pass.",
+    "timestamp": "2026-07-19T20:46:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4028",
+    "machine": "Welding Cell Power Unit #20",
+    "equipmentId": "EQ-058",
+    "operator": "Markus Schmidt",
+    "note": "Coolant temperature warning light flickered twice around 14:00.",
+    "timestamp": "2026-07-19T20:01:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4029",
+    "machine": "Pneumatic Cylinder Station #20",
+    "equipmentId": "EQ-060",
+    "operator": "Sanjay Kumar",
+    "note": "Robot arm Joint 3 jerked during rapid move sequence.",
+    "timestamp": "2026-07-19T19:16:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4030",
+    "machine": "Hydraulic Pump Unit #21",
+    "equipmentId": "EQ-062",
+    "operator": "Anna Kovalenko",
+    "note": "Forklift #2 brake pedal feels soft, reported to shift lead.",
+    "timestamp": "2026-07-19T18:31:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4031",
+    "machine": "6-Axis Robot Arm #22",
+    "equipmentId": "EQ-064",
+    "operator": "Tom Bradley",
+    "note": "Observed unusual vibration from Conveyor C3 during evening shift.",
+    "timestamp": "2026-07-19T17:46:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4032",
+    "machine": "High Pressure Boiler #22",
+    "equipmentId": "EQ-066",
+    "operator": "Janice Wu",
+    "note": "Hydraulic pressure dropped suddenly when press engaged cycle 4.",
+    "timestamp": "2026-07-19T17:01:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4033",
+    "machine": "Electric Forklift #23",
+    "equipmentId": "EQ-068",
+    "operator": "Markus Schmidt",
+    "note": "Hearing high pitched whine from spindle bearing during heavy cutting pass.",
+    "timestamp": "2026-07-19T16:16:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4034",
+    "machine": "Diesel Backup Generator #24",
+    "equipmentId": "EQ-070",
+    "operator": "Sanjay Kumar",
+    "note": "Coolant temperature warning light flickered twice around 14:00.",
+    "timestamp": "2026-07-19T15:31:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4035",
+    "machine": "Stamping Press Feed #24",
+    "equipmentId": "EQ-072",
+    "operator": "Anna Kovalenko",
+    "note": "Robot arm Joint 3 jerked during rapid move sequence.",
+    "timestamp": "2026-07-19T14:46:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4036",
+    "machine": "Thermal Treatment Oven #25",
+    "equipmentId": "EQ-074",
+    "operator": "Tom Bradley",
+    "note": "Forklift #2 brake pedal feels soft, reported to shift lead.",
+    "timestamp": "2026-07-19T14:01:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4037",
+    "machine": "Conveyor Belt Motor #26",
+    "equipmentId": "EQ-076",
+    "operator": "Janice Wu",
+    "note": "Observed unusual vibration from Conveyor C3 during evening shift.",
+    "timestamp": "2026-07-19T13:16:22.542Z",
+    "shift": "Morning"
+  },
+  {
+    "noteId": "NOTE-4038",
+    "machine": "Bearing Assembly #26",
+    "equipmentId": "EQ-078",
+    "operator": "Markus Schmidt",
+    "note": "Hydraulic pressure dropped suddenly when press engaged cycle 4.",
+    "timestamp": "2026-07-19T12:31:22.542Z",
+    "shift": "Evening"
+  },
+  {
+    "noteId": "NOTE-4039",
+    "machine": "5-Axis CNC Spindle #27",
+    "equipmentId": "EQ-080",
+    "operator": "Sanjay Kumar",
+    "note": "Hearing high pitched whine from spindle bearing during heavy cutting pass.",
+    "timestamp": "2026-07-19T11:46:22.542Z",
+    "shift": "Night"
+  },
+  {
+    "noteId": "NOTE-4040",
+    "machine": "Rotary Screw Compressor #28",
+    "equipmentId": "EQ-082",
+    "operator": "Anna Kovalenko",
+    "note": "Coolant temperature warning light flickered twice around 14:00.",
+    "timestamp": "2026-07-19T11:01:22.542Z",
+    "shift": "Evening"
+  }
+]

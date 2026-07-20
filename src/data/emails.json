@@ -1,0 +1,302 @@
+[
+  {
+    "emailId": "EML-6001",
+    "sender": "Plant Manager Detroit <pmanager.a@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding 6-Axis Robot Arm #2",
+    "body": "Team, thermal sensors on 6-Axis Robot Arm #2 (EQ-004) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T15:54:42.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-004",
+    "equipmentName": "6-Axis Robot Arm #2"
+  },
+  {
+    "emailId": "EML-6002",
+    "sender": "Reliability Lead Stuttgart <reliability.b@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Rotary Screw Compressor #3",
+    "body": "Team, thermal sensors on Rotary Screw Compressor #3 (EQ-007) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T14:48:02.542Z",
+    "urgency": "High",
+    "equipmentId": "EQ-007",
+    "equipmentName": "Rotary Screw Compressor #3"
+  },
+  {
+    "emailId": "EML-6003",
+    "sender": "EHS Safety Director <ehs@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Diesel Backup Generator #4",
+    "body": "Team, thermal sensors on Diesel Backup Generator #4 (EQ-010) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T13:41:22.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-010",
+    "equipmentName": "Diesel Backup Generator #4"
+  },
+  {
+    "emailId": "EML-6004",
+    "sender": "Maintenance Supervisor <super.c@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Welding Cell Power Unit #5",
+    "body": "Team, thermal sensors on Welding Cell Power Unit #5 (EQ-013) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T12:34:42.542Z",
+    "urgency": "Critical",
+    "equipmentId": "EQ-013",
+    "equipmentName": "Welding Cell Power Unit #5"
+  },
+  {
+    "emailId": "EML-6005",
+    "sender": "Plant Manager Detroit <pmanager.a@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Conveyor Belt Motor #6",
+    "body": "Team, thermal sensors on Conveyor Belt Motor #6 (EQ-016) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T11:28:02.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-016",
+    "equipmentName": "Conveyor Belt Motor #6"
+  },
+  {
+    "emailId": "EML-6006",
+    "sender": "Reliability Lead Stuttgart <reliability.b@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding 6-Axis Robot Arm #7",
+    "body": "Team, thermal sensors on 6-Axis Robot Arm #7 (EQ-019) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T10:21:22.542Z",
+    "urgency": "High",
+    "equipmentId": "EQ-019",
+    "equipmentName": "6-Axis Robot Arm #7"
+  },
+  {
+    "emailId": "EML-6007",
+    "sender": "EHS Safety Director <ehs@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Rotary Screw Compressor #8",
+    "body": "Team, thermal sensors on Rotary Screw Compressor #8 (EQ-022) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T09:14:42.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-022",
+    "equipmentName": "Rotary Screw Compressor #8"
+  },
+  {
+    "emailId": "EML-6008",
+    "sender": "Maintenance Supervisor <super.c@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Diesel Backup Generator #9",
+    "body": "Team, thermal sensors on Diesel Backup Generator #9 (EQ-025) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T08:08:02.542Z",
+    "urgency": "Critical",
+    "equipmentId": "EQ-025",
+    "equipmentName": "Diesel Backup Generator #9"
+  },
+  {
+    "emailId": "EML-6009",
+    "sender": "Plant Manager Detroit <pmanager.a@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Welding Cell Power Unit #10",
+    "body": "Team, thermal sensors on Welding Cell Power Unit #10 (EQ-028) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T07:01:22.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-028",
+    "equipmentName": "Welding Cell Power Unit #10"
+  },
+  {
+    "emailId": "EML-6010",
+    "sender": "Reliability Lead Stuttgart <reliability.b@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Conveyor Belt Motor #11",
+    "body": "Team, thermal sensors on Conveyor Belt Motor #11 (EQ-031) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T05:54:42.542Z",
+    "urgency": "High",
+    "equipmentId": "EQ-031",
+    "equipmentName": "Conveyor Belt Motor #11"
+  },
+  {
+    "emailId": "EML-6011",
+    "sender": "EHS Safety Director <ehs@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding 6-Axis Robot Arm #12",
+    "body": "Team, thermal sensors on 6-Axis Robot Arm #12 (EQ-034) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T04:48:02.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-034",
+    "equipmentName": "6-Axis Robot Arm #12"
+  },
+  {
+    "emailId": "EML-6012",
+    "sender": "Maintenance Supervisor <super.c@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Rotary Screw Compressor #13",
+    "body": "Team, thermal sensors on Rotary Screw Compressor #13 (EQ-037) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T03:41:22.542Z",
+    "urgency": "Critical",
+    "equipmentId": "EQ-037",
+    "equipmentName": "Rotary Screw Compressor #13"
+  },
+  {
+    "emailId": "EML-6013",
+    "sender": "Plant Manager Detroit <pmanager.a@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Diesel Backup Generator #14",
+    "body": "Team, thermal sensors on Diesel Backup Generator #14 (EQ-040) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T02:34:42.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-040",
+    "equipmentName": "Diesel Backup Generator #14"
+  },
+  {
+    "emailId": "EML-6014",
+    "sender": "Reliability Lead Stuttgart <reliability.b@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Welding Cell Power Unit #15",
+    "body": "Team, thermal sensors on Welding Cell Power Unit #15 (EQ-043) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T01:28:02.542Z",
+    "urgency": "High",
+    "equipmentId": "EQ-043",
+    "equipmentName": "Welding Cell Power Unit #15"
+  },
+  {
+    "emailId": "EML-6015",
+    "sender": "EHS Safety Director <ehs@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Conveyor Belt Motor #16",
+    "body": "Team, thermal sensors on Conveyor Belt Motor #16 (EQ-046) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-20T00:21:22.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-046",
+    "equipmentName": "Conveyor Belt Motor #16"
+  },
+  {
+    "emailId": "EML-6016",
+    "sender": "Maintenance Supervisor <super.c@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding 6-Axis Robot Arm #17",
+    "body": "Team, thermal sensors on 6-Axis Robot Arm #17 (EQ-049) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T23:14:42.542Z",
+    "urgency": "Critical",
+    "equipmentId": "EQ-049",
+    "equipmentName": "6-Axis Robot Arm #17"
+  },
+  {
+    "emailId": "EML-6017",
+    "sender": "Plant Manager Detroit <pmanager.a@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Rotary Screw Compressor #18",
+    "body": "Team, thermal sensors on Rotary Screw Compressor #18 (EQ-052) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T22:08:02.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-052",
+    "equipmentName": "Rotary Screw Compressor #18"
+  },
+  {
+    "emailId": "EML-6018",
+    "sender": "Reliability Lead Stuttgart <reliability.b@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Diesel Backup Generator #19",
+    "body": "Team, thermal sensors on Diesel Backup Generator #19 (EQ-055) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T21:01:22.542Z",
+    "urgency": "High",
+    "equipmentId": "EQ-055",
+    "equipmentName": "Diesel Backup Generator #19"
+  },
+  {
+    "emailId": "EML-6019",
+    "sender": "EHS Safety Director <ehs@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Welding Cell Power Unit #20",
+    "body": "Team, thermal sensors on Welding Cell Power Unit #20 (EQ-058) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T19:54:42.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-058",
+    "equipmentName": "Welding Cell Power Unit #20"
+  },
+  {
+    "emailId": "EML-6020",
+    "sender": "Maintenance Supervisor <super.c@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Conveyor Belt Motor #21",
+    "body": "Team, thermal sensors on Conveyor Belt Motor #21 (EQ-061) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T18:48:02.542Z",
+    "urgency": "Critical",
+    "equipmentId": "EQ-061",
+    "equipmentName": "Conveyor Belt Motor #21"
+  },
+  {
+    "emailId": "EML-6021",
+    "sender": "Plant Manager Detroit <pmanager.a@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding 6-Axis Robot Arm #22",
+    "body": "Team, thermal sensors on 6-Axis Robot Arm #22 (EQ-064) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T17:41:22.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-064",
+    "equipmentName": "6-Axis Robot Arm #22"
+  },
+  {
+    "emailId": "EML-6022",
+    "sender": "Reliability Lead Stuttgart <reliability.b@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Rotary Screw Compressor #23",
+    "body": "Team, thermal sensors on Rotary Screw Compressor #23 (EQ-067) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T16:34:42.542Z",
+    "urgency": "High",
+    "equipmentId": "EQ-067",
+    "equipmentName": "Rotary Screw Compressor #23"
+  },
+  {
+    "emailId": "EML-6023",
+    "sender": "EHS Safety Director <ehs@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Diesel Backup Generator #24",
+    "body": "Team, thermal sensors on Diesel Backup Generator #24 (EQ-070) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T15:28:02.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-070",
+    "equipmentName": "Diesel Backup Generator #24"
+  },
+  {
+    "emailId": "EML-6024",
+    "sender": "Maintenance Supervisor <super.c@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Welding Cell Power Unit #25",
+    "body": "Team, thermal sensors on Welding Cell Power Unit #25 (EQ-073) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T14:21:22.542Z",
+    "urgency": "Critical",
+    "equipmentId": "EQ-073",
+    "equipmentName": "Welding Cell Power Unit #25"
+  },
+  {
+    "emailId": "EML-6025",
+    "sender": "Plant Manager Detroit <pmanager.a@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Conveyor Belt Motor #26",
+    "body": "Team, thermal sensors on Conveyor Belt Motor #26 (EQ-076) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T13:14:42.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-076",
+    "equipmentName": "Conveyor Belt Motor #26"
+  },
+  {
+    "emailId": "EML-6026",
+    "sender": "Reliability Lead Stuttgart <reliability.b@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding 6-Axis Robot Arm #27",
+    "body": "Team, thermal sensors on 6-Axis Robot Arm #27 (EQ-079) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T12:08:02.542Z",
+    "urgency": "High",
+    "equipmentId": "EQ-079",
+    "equipmentName": "6-Axis Robot Arm #27"
+  },
+  {
+    "emailId": "EML-6027",
+    "sender": "EHS Safety Director <ehs@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Rotary Screw Compressor #28",
+    "body": "Team, thermal sensors on Rotary Screw Compressor #28 (EQ-082) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T11:01:22.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-082",
+    "equipmentName": "Rotary Screw Compressor #28"
+  },
+  {
+    "emailId": "EML-6028",
+    "sender": "Maintenance Supervisor <super.c@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Diesel Backup Generator #29",
+    "body": "Team, thermal sensors on Diesel Backup Generator #29 (EQ-085) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T09:54:42.542Z",
+    "urgency": "Critical",
+    "equipmentId": "EQ-085",
+    "equipmentName": "Diesel Backup Generator #29"
+  },
+  {
+    "emailId": "EML-6029",
+    "sender": "Plant Manager Detroit <pmanager.a@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Welding Cell Power Unit #30",
+    "body": "Team, thermal sensors on Welding Cell Power Unit #30 (EQ-088) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T08:48:02.542Z",
+    "urgency": "Medium",
+    "equipmentId": "EQ-088",
+    "equipmentName": "Welding Cell Power Unit #30"
+  },
+  {
+    "emailId": "EML-6030",
+    "sender": "Reliability Lead Stuttgart <reliability.b@taskpilot-industrial.com>",
+    "subject": "[ALERT] Urgent telemetry notification regarding Conveyor Belt Motor #31",
+    "body": "Team, thermal sensors on Conveyor Belt Motor #31 (EQ-091) at Plant A registered consecutive spikes during production cycle. Requesting instant inspection and work order assignment.",
+    "timestamp": "2026-07-19T07:41:22.542Z",
+    "urgency": "High",
+    "equipmentId": "EQ-091",
+    "equipmentName": "Conveyor Belt Motor #31"
+  }
+]

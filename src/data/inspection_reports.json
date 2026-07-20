@@ -1,0 +1,402 @@
+[
+  {
+    "inspectionId": "INSP-3001",
+    "machine": "6-Axis Robot Arm #2",
+    "equipmentId": "EQ-004",
+    "finding": "Noted high axial play in drive coupling.",
+    "recommendedAction": "Schedule maintenance service for 6-Axis Robot Arm #2 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-20T15:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3002",
+    "machine": "Rotary Screw Compressor #3",
+    "equipmentId": "EQ-007",
+    "finding": "Minor hydraulic fluid seepage near solenoid manifold valve B.",
+    "recommendedAction": "Schedule maintenance service for Rotary Screw Compressor #3 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-20T13:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3003",
+    "machine": "Diesel Backup Generator #4",
+    "equipmentId": "EQ-010",
+    "finding": "Air filter particulate accumulation exceeds 80% threshold.",
+    "recommendedAction": "Schedule maintenance service for Diesel Backup Generator #4 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-20T11:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3004",
+    "machine": "Welding Cell Power Unit #5",
+    "equipmentId": "EQ-013",
+    "finding": "Thermal imaging revealed hot spot at 92°C on main circuit breaker.",
+    "recommendedAction": "Schedule maintenance service for Welding Cell Power Unit #5 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-20T09:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3005",
+    "machine": "Conveyor Belt Motor #6",
+    "equipmentId": "EQ-016",
+    "finding": "Coolant fluid pH dropped below 6.5 indicating breakdown.",
+    "recommendedAction": "Schedule maintenance service for Conveyor Belt Motor #6 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-20T07:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3006",
+    "machine": "6-Axis Robot Arm #7",
+    "equipmentId": "EQ-019",
+    "finding": "Excessive gear backlash recorded during manual rotation test.",
+    "recommendedAction": "Schedule maintenance service for 6-Axis Robot Arm #7 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-20T05:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3007",
+    "machine": "Rotary Screw Compressor #8",
+    "equipmentId": "EQ-022",
+    "finding": "Noted high axial play in drive coupling.",
+    "recommendedAction": "Schedule maintenance service for Rotary Screw Compressor #8 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-20T03:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3008",
+    "machine": "Diesel Backup Generator #9",
+    "equipmentId": "EQ-025",
+    "finding": "Minor hydraulic fluid seepage near solenoid manifold valve B.",
+    "recommendedAction": "Schedule maintenance service for Diesel Backup Generator #9 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-20T01:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3009",
+    "machine": "Welding Cell Power Unit #10",
+    "equipmentId": "EQ-028",
+    "finding": "Air filter particulate accumulation exceeds 80% threshold.",
+    "recommendedAction": "Schedule maintenance service for Welding Cell Power Unit #10 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-19T23:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3010",
+    "machine": "Conveyor Belt Motor #11",
+    "equipmentId": "EQ-031",
+    "finding": "Thermal imaging revealed hot spot at 92°C on main circuit breaker.",
+    "recommendedAction": "Schedule maintenance service for Conveyor Belt Motor #11 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-19T21:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3011",
+    "machine": "6-Axis Robot Arm #12",
+    "equipmentId": "EQ-034",
+    "finding": "Coolant fluid pH dropped below 6.5 indicating breakdown.",
+    "recommendedAction": "Schedule maintenance service for 6-Axis Robot Arm #12 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-19T19:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3012",
+    "machine": "Rotary Screw Compressor #13",
+    "equipmentId": "EQ-037",
+    "finding": "Excessive gear backlash recorded during manual rotation test.",
+    "recommendedAction": "Schedule maintenance service for Rotary Screw Compressor #13 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-19T17:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3013",
+    "machine": "Diesel Backup Generator #14",
+    "equipmentId": "EQ-040",
+    "finding": "Noted high axial play in drive coupling.",
+    "recommendedAction": "Schedule maintenance service for Diesel Backup Generator #14 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-19T15:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3014",
+    "machine": "Welding Cell Power Unit #15",
+    "equipmentId": "EQ-043",
+    "finding": "Minor hydraulic fluid seepage near solenoid manifold valve B.",
+    "recommendedAction": "Schedule maintenance service for Welding Cell Power Unit #15 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-19T13:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3015",
+    "machine": "Conveyor Belt Motor #16",
+    "equipmentId": "EQ-046",
+    "finding": "Air filter particulate accumulation exceeds 80% threshold.",
+    "recommendedAction": "Schedule maintenance service for Conveyor Belt Motor #16 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-19T11:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3016",
+    "machine": "6-Axis Robot Arm #17",
+    "equipmentId": "EQ-049",
+    "finding": "Thermal imaging revealed hot spot at 92°C on main circuit breaker.",
+    "recommendedAction": "Schedule maintenance service for 6-Axis Robot Arm #17 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-19T09:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3017",
+    "machine": "Rotary Screw Compressor #18",
+    "equipmentId": "EQ-052",
+    "finding": "Coolant fluid pH dropped below 6.5 indicating breakdown.",
+    "recommendedAction": "Schedule maintenance service for Rotary Screw Compressor #18 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-19T07:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3018",
+    "machine": "Diesel Backup Generator #19",
+    "equipmentId": "EQ-055",
+    "finding": "Excessive gear backlash recorded during manual rotation test.",
+    "recommendedAction": "Schedule maintenance service for Diesel Backup Generator #19 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-19T05:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3019",
+    "machine": "Welding Cell Power Unit #20",
+    "equipmentId": "EQ-058",
+    "finding": "Noted high axial play in drive coupling.",
+    "recommendedAction": "Schedule maintenance service for Welding Cell Power Unit #20 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-19T03:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3020",
+    "machine": "Conveyor Belt Motor #21",
+    "equipmentId": "EQ-061",
+    "finding": "Minor hydraulic fluid seepage near solenoid manifold valve B.",
+    "recommendedAction": "Schedule maintenance service for Conveyor Belt Motor #21 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-19T01:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3021",
+    "machine": "6-Axis Robot Arm #22",
+    "equipmentId": "EQ-064",
+    "finding": "Air filter particulate accumulation exceeds 80% threshold.",
+    "recommendedAction": "Schedule maintenance service for 6-Axis Robot Arm #22 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-18T23:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3022",
+    "machine": "Rotary Screw Compressor #23",
+    "equipmentId": "EQ-067",
+    "finding": "Thermal imaging revealed hot spot at 92°C on main circuit breaker.",
+    "recommendedAction": "Schedule maintenance service for Rotary Screw Compressor #23 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-18T21:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3023",
+    "machine": "Diesel Backup Generator #24",
+    "equipmentId": "EQ-070",
+    "finding": "Coolant fluid pH dropped below 6.5 indicating breakdown.",
+    "recommendedAction": "Schedule maintenance service for Diesel Backup Generator #24 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-18T19:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3024",
+    "machine": "Welding Cell Power Unit #25",
+    "equipmentId": "EQ-073",
+    "finding": "Excessive gear backlash recorded during manual rotation test.",
+    "recommendedAction": "Schedule maintenance service for Welding Cell Power Unit #25 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-18T17:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3025",
+    "machine": "Conveyor Belt Motor #26",
+    "equipmentId": "EQ-076",
+    "finding": "Noted high axial play in drive coupling.",
+    "recommendedAction": "Schedule maintenance service for Conveyor Belt Motor #26 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-18T15:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3026",
+    "machine": "6-Axis Robot Arm #27",
+    "equipmentId": "EQ-079",
+    "finding": "Minor hydraulic fluid seepage near solenoid manifold valve B.",
+    "recommendedAction": "Schedule maintenance service for 6-Axis Robot Arm #27 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-18T13:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3027",
+    "machine": "Rotary Screw Compressor #28",
+    "equipmentId": "EQ-082",
+    "finding": "Air filter particulate accumulation exceeds 80% threshold.",
+    "recommendedAction": "Schedule maintenance service for Rotary Screw Compressor #28 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-18T11:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3028",
+    "machine": "Diesel Backup Generator #29",
+    "equipmentId": "EQ-085",
+    "finding": "Thermal imaging revealed hot spot at 92°C on main circuit breaker.",
+    "recommendedAction": "Schedule maintenance service for Diesel Backup Generator #29 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-18T09:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3029",
+    "machine": "Welding Cell Power Unit #30",
+    "equipmentId": "EQ-088",
+    "finding": "Coolant fluid pH dropped below 6.5 indicating breakdown.",
+    "recommendedAction": "Schedule maintenance service for Welding Cell Power Unit #30 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-18T07:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3030",
+    "machine": "Conveyor Belt Motor #31",
+    "equipmentId": "EQ-091",
+    "finding": "Excessive gear backlash recorded during manual rotation test.",
+    "recommendedAction": "Schedule maintenance service for Conveyor Belt Motor #31 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-18T05:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3031",
+    "machine": "6-Axis Robot Arm #32",
+    "equipmentId": "EQ-094",
+    "finding": "Noted high axial play in drive coupling.",
+    "recommendedAction": "Schedule maintenance service for 6-Axis Robot Arm #32 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-18T03:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3032",
+    "machine": "Rotary Screw Compressor #33",
+    "equipmentId": "EQ-097",
+    "finding": "Minor hydraulic fluid seepage near solenoid manifold valve B.",
+    "recommendedAction": "Schedule maintenance service for Rotary Screw Compressor #33 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-18T01:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3033",
+    "machine": "Diesel Backup Generator #34",
+    "equipmentId": "EQ-100",
+    "finding": "Air filter particulate accumulation exceeds 80% threshold.",
+    "recommendedAction": "Schedule maintenance service for Diesel Backup Generator #34 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-17T23:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3034",
+    "machine": "Bearing Assembly #1",
+    "equipmentId": "EQ-003",
+    "finding": "Thermal imaging revealed hot spot at 92°C on main circuit breaker.",
+    "recommendedAction": "Schedule maintenance service for Bearing Assembly #1 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-17T21:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3035",
+    "machine": "High Pressure Boiler #2",
+    "equipmentId": "EQ-006",
+    "finding": "Coolant fluid pH dropped below 6.5 indicating breakdown.",
+    "recommendedAction": "Schedule maintenance service for High Pressure Boiler #2 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-17T19:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3036",
+    "machine": "HVAC Chilled Water Filter #3",
+    "equipmentId": "EQ-009",
+    "finding": "Excessive gear backlash recorded during manual rotation test.",
+    "recommendedAction": "Schedule maintenance service for HVAC Chilled Water Filter #3 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-17T17:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3037",
+    "machine": "Stamping Press Feed #4",
+    "equipmentId": "EQ-012",
+    "finding": "Noted high axial play in drive coupling.",
+    "recommendedAction": "Schedule maintenance service for Stamping Press Feed #4 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Robert Hayes (Quality Inspector)",
+    "timestamp": "2026-07-17T15:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3038",
+    "machine": "Pneumatic Cylinder Station #5",
+    "equipmentId": "EQ-015",
+    "finding": "Minor hydraulic fluid seepage near solenoid manifold valve B.",
+    "recommendedAction": "Schedule maintenance service for Pneumatic Cylinder Station #5 within 48 hours.",
+    "risk": "High",
+    "inspector": "Maria Santos (Safety Auditor)",
+    "timestamp": "2026-07-17T13:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3039",
+    "machine": "Bearing Assembly #6",
+    "equipmentId": "EQ-018",
+    "finding": "Air filter particulate accumulation exceeds 80% threshold.",
+    "recommendedAction": "Schedule maintenance service for Bearing Assembly #6 within 48 hours.",
+    "risk": "Medium",
+    "inspector": "Alex Chen (Reliability Eng)",
+    "timestamp": "2026-07-17T11:01:22.542Z"
+  },
+  {
+    "inspectionId": "INSP-3040",
+    "machine": "High Pressure Boiler #7",
+    "equipmentId": "EQ-021",
+    "finding": "Thermal imaging revealed hot spot at 92°C on main circuit breaker.",
+    "recommendedAction": "Schedule maintenance service for High Pressure Boiler #7 within 48 hours.",
+    "risk": "Critical",
+    "inspector": "David Miller (Compliance Officer)",
+    "timestamp": "2026-07-17T09:01:22.542Z"
+  }
+]

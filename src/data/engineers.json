@@ -1,0 +1,137 @@
+[
+  {
+    "engineerId": "ENG-01",
+    "name": "Marcus Vance",
+    "plant": "Plant A",
+    "specialization": "Robotics & Servo Calibration",
+    "assignedTasksCount": 4,
+    "status": "Active",
+    "productivityScore": 94
+  },
+  {
+    "engineerId": "ENG-02",
+    "name": "Elena Rostova",
+    "plant": "Plant A",
+    "specialization": "Vibration & Spindle Analysis",
+    "assignedTasksCount": 5,
+    "status": "On Shift",
+    "productivityScore": 98
+  },
+  {
+    "engineerId": "ENG-03",
+    "name": "Devon Miller",
+    "plant": "Plant B",
+    "specialization": "Hydraulics & Fluid Power",
+    "assignedTasksCount": 3,
+    "status": "Active",
+    "productivityScore": 91
+  },
+  {
+    "engineerId": "ENG-04",
+    "name": "Sarah Jenkins",
+    "plant": "Plant B",
+    "specialization": "High Pressure Boilers & Safety",
+    "assignedTasksCount": 4,
+    "status": "On Shift",
+    "productivityScore": 95
+  },
+  {
+    "engineerId": "ENG-05",
+    "name": "Vikram Patel",
+    "plant": "Plant C",
+    "specialization": "CNC Motion Control & Drives",
+    "assignedTasksCount": 3,
+    "status": "Active",
+    "productivityScore": 92
+  },
+  {
+    "engineerId": "ENG-06",
+    "name": "Hans Weber",
+    "plant": "Plant C",
+    "specialization": "Thermal Dynamics & Cooling",
+    "assignedTasksCount": 4,
+    "status": "On Shift",
+    "productivityScore": 89
+  },
+  {
+    "engineerId": "ENG-07",
+    "name": "Chen Wei",
+    "plant": "Plant A",
+    "specialization": "PLC Logic & Sensor Arrays",
+    "assignedTasksCount": 2,
+    "status": "On Break",
+    "productivityScore": 96
+  },
+  {
+    "engineerId": "ENG-08",
+    "name": "Carlos Mendez",
+    "plant": "Plant B",
+    "specialization": "Heavy Electrical & Generators",
+    "assignedTasksCount": 3,
+    "status": "Active",
+    "productivityScore": 90
+  },
+  {
+    "engineerId": "ENG-09",
+    "name": "Aisha Khan",
+    "plant": "Plant C",
+    "specialization": "Pneumatics & Compressors",
+    "assignedTasksCount": 4,
+    "status": "On Shift",
+    "productivityScore": 93
+  },
+  {
+    "engineerId": "ENG-10",
+    "name": "Liam O'Connor",
+    "plant": "Plant A",
+    "specialization": "Conveyor Belts & Mechanical",
+    "assignedTasksCount": 3,
+    "status": "Active",
+    "productivityScore": 87
+  },
+  {
+    "engineerId": "ENG-11",
+    "name": "Kavita Rao",
+    "plant": "Plant B",
+    "specialization": "HVAC & Environmental",
+    "assignedTasksCount": 2,
+    "status": "On Shift",
+    "productivityScore": 94
+  },
+  {
+    "engineerId": "ENG-12",
+    "name": "Tariq Al-Mansoor",
+    "plant": "Plant C",
+    "specialization": "Forklifts & Fleet Maintenance",
+    "assignedTasksCount": 3,
+    "status": "Active",
+    "productivityScore": 88
+  },
+  {
+    "engineerId": "ENG-13",
+    "name": "Rachel Adams",
+    "plant": "Plant A",
+    "specialization": "Predictive Telemetry & AI",
+    "assignedTasksCount": 4,
+    "status": "On Shift",
+    "productivityScore": 99
+  },
+  {
+    "engineerId": "ENG-14",
+    "name": "Dmitri Volkov",
+    "plant": "Plant B",
+    "specialization": "Structural Alignment & Gearboxes",
+    "assignedTasksCount": 3,
+    "status": "Active",
+    "productivityScore": 90
+  },
+  {
+    "engineerId": "ENG-15",
+    "name": "Sophie Martin",
+    "plant": "Plant C",
+    "specialization": "Quality Metrology & Calibrations",
+    "assignedTasksCount": 3,
+    "status": "Active",
+    "productivityScore": 92
+  }
+]

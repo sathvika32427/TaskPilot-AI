@@ -1,0 +1,1002 @@
+[
+  {
+    "equipmentId": "EQ-001",
+    "name": "Conveyor Belt Motor #1",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Assembly Line 1",
+    "status": "Operational",
+    "healthScore": 89,
+    "lastMaintenanceDate": "2026-07-15"
+  },
+  {
+    "equipmentId": "EQ-002",
+    "name": "Hydraulic Pump Unit #1",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "Hydraulics Station 2",
+    "status": "Operational",
+    "healthScore": 86,
+    "lastMaintenanceDate": "2026-07-12"
+  },
+  {
+    "equipmentId": "EQ-003",
+    "name": "Bearing Assembly #1",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "Packaging Line 1",
+    "status": "Operational",
+    "healthScore": 85,
+    "lastMaintenanceDate": "2026-07-09"
+  },
+  {
+    "equipmentId": "EQ-004",
+    "name": "6-Axis Robot Arm #2",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Robot Cell 4",
+    "status": "Warning",
+    "healthScore": 70,
+    "lastMaintenanceDate": "2026-07-06"
+  },
+  {
+    "equipmentId": "EQ-005",
+    "name": "5-Axis CNC Spindle #2",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "Conveyor Belt Line 3",
+    "status": "Operational",
+    "healthScore": 85,
+    "lastMaintenanceDate": "2026-07-03"
+  },
+  {
+    "equipmentId": "EQ-006",
+    "name": "High Pressure Boiler #2",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "Foundry & Casting C",
+    "status": "Operational",
+    "healthScore": 87,
+    "lastMaintenanceDate": "2026-06-30"
+  },
+  {
+    "equipmentId": "EQ-007",
+    "name": "Rotary Screw Compressor #3",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Stamping Bay 3",
+    "status": "Critical",
+    "healthScore": 53,
+    "lastMaintenanceDate": "2026-06-27"
+  },
+  {
+    "equipmentId": "EQ-008",
+    "name": "Electric Forklift #3",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "Boiler Room B",
+    "status": "Warning",
+    "healthScore": 67,
+    "lastMaintenanceDate": "2026-06-24"
+  },
+  {
+    "equipmentId": "EQ-009",
+    "name": "HVAC Chilled Water Filter #3",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "HVAC Substation",
+    "status": "Maintenance",
+    "healthScore": 78,
+    "lastMaintenanceDate": "2026-06-21"
+  },
+  {
+    "equipmentId": "EQ-010",
+    "name": "Diesel Backup Generator #4",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Machining Zone 2",
+    "status": "Operational",
+    "healthScore": 85,
+    "lastMaintenanceDate": "2026-06-18"
+  },
+  {
+    "equipmentId": "EQ-011",
+    "name": "Injection Molding Press #4",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "CNC Milling Line B",
+    "status": "Operational",
+    "healthScore": 80,
+    "lastMaintenanceDate": "2026-06-15"
+  },
+  {
+    "equipmentId": "EQ-012",
+    "name": "Stamping Press Feed #4",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "Robotic Welding Bay",
+    "status": "Warning",
+    "healthScore": 72,
+    "lastMaintenanceDate": "2026-06-12"
+  },
+  {
+    "equipmentId": "EQ-013",
+    "name": "Welding Cell Power Unit #5",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Paint Shop A",
+    "status": "Operational",
+    "healthScore": 85,
+    "lastMaintenanceDate": "2026-06-09"
+  },
+  {
+    "equipmentId": "EQ-014",
+    "name": "Thermal Treatment Oven #5",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "Compressor House",
+    "status": "Critical",
+    "healthScore": 62,
+    "lastMaintenanceDate": "2026-06-06"
+  },
+  {
+    "equipmentId": "EQ-015",
+    "name": "Pneumatic Cylinder Station #5",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "Power Gen Facility",
+    "status": "Operational",
+    "healthScore": 92,
+    "lastMaintenanceDate": "2026-06-03"
+  },
+  {
+    "equipmentId": "EQ-016",
+    "name": "Conveyor Belt Motor #6",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Assembly Line 1",
+    "status": "Warning",
+    "healthScore": 83,
+    "lastMaintenanceDate": "2026-05-31"
+  },
+  {
+    "equipmentId": "EQ-017",
+    "name": "Hydraulic Pump Unit #6",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "Hydraulics Station 2",
+    "status": "Operational",
+    "healthScore": 93,
+    "lastMaintenanceDate": "2026-05-28"
+  },
+  {
+    "equipmentId": "EQ-018",
+    "name": "Bearing Assembly #6",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "Packaging Line 1",
+    "status": "Maintenance",
+    "healthScore": 80,
+    "lastMaintenanceDate": "2026-05-25"
+  },
+  {
+    "equipmentId": "EQ-019",
+    "name": "6-Axis Robot Arm #7",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Robot Cell 4",
+    "status": "Operational",
+    "healthScore": 83,
+    "lastMaintenanceDate": "2026-05-22"
+  },
+  {
+    "equipmentId": "EQ-020",
+    "name": "5-Axis CNC Spindle #7",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "Conveyor Belt Line 3",
+    "status": "Warning",
+    "healthScore": 69,
+    "lastMaintenanceDate": "2026-05-19"
+  },
+  {
+    "equipmentId": "EQ-021",
+    "name": "High Pressure Boiler #7",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "Foundry & Casting C",
+    "status": "Critical",
+    "healthScore": 61,
+    "lastMaintenanceDate": "2026-05-16"
+  },
+  {
+    "equipmentId": "EQ-022",
+    "name": "Rotary Screw Compressor #8",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Stamping Bay 3",
+    "status": "Operational",
+    "healthScore": 95,
+    "lastMaintenanceDate": "2026-05-13"
+  },
+  {
+    "equipmentId": "EQ-023",
+    "name": "Electric Forklift #8",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "Boiler Room B",
+    "status": "Operational",
+    "healthScore": 84,
+    "lastMaintenanceDate": "2026-05-10"
+  },
+  {
+    "equipmentId": "EQ-024",
+    "name": "HVAC Chilled Water Filter #8",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "HVAC Substation",
+    "status": "Warning",
+    "healthScore": 81,
+    "lastMaintenanceDate": "2026-05-07"
+  },
+  {
+    "equipmentId": "EQ-025",
+    "name": "Diesel Backup Generator #9",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Machining Zone 2",
+    "status": "Operational",
+    "healthScore": 99,
+    "lastMaintenanceDate": "2026-05-04"
+  },
+  {
+    "equipmentId": "EQ-026",
+    "name": "Injection Molding Press #9",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "CNC Milling Line B",
+    "status": "Operational",
+    "healthScore": 82,
+    "lastMaintenanceDate": "2026-05-01"
+  },
+  {
+    "equipmentId": "EQ-027",
+    "name": "Stamping Press Feed #9",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "Robotic Welding Bay",
+    "status": "Maintenance",
+    "healthScore": 85,
+    "lastMaintenanceDate": "2026-04-28"
+  },
+  {
+    "equipmentId": "EQ-028",
+    "name": "Welding Cell Power Unit #10",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Paint Shop A",
+    "status": "Critical",
+    "healthScore": 43,
+    "lastMaintenanceDate": "2026-04-25"
+  },
+  {
+    "equipmentId": "EQ-029",
+    "name": "Thermal Treatment Oven #10",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "Compressor House",
+    "status": "Operational",
+    "healthScore": 88,
+    "lastMaintenanceDate": "2026-04-22"
+  },
+  {
+    "equipmentId": "EQ-030",
+    "name": "Pneumatic Cylinder Station #10",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "Power Gen Facility",
+    "status": "Operational",
+    "healthScore": 81,
+    "lastMaintenanceDate": "2026-04-19"
+  },
+  {
+    "equipmentId": "EQ-031",
+    "name": "Conveyor Belt Motor #11",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Assembly Line 1",
+    "status": "Operational",
+    "healthScore": 99,
+    "lastMaintenanceDate": "2026-04-16"
+  },
+  {
+    "equipmentId": "EQ-032",
+    "name": "Hydraulic Pump Unit #11",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "Hydraulics Station 2",
+    "status": "Warning",
+    "healthScore": 68,
+    "lastMaintenanceDate": "2026-04-13"
+  },
+  {
+    "equipmentId": "EQ-033",
+    "name": "Bearing Assembly #11",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "Packaging Line 1",
+    "status": "Operational",
+    "healthScore": 96,
+    "lastMaintenanceDate": "2026-04-10"
+  },
+  {
+    "equipmentId": "EQ-034",
+    "name": "6-Axis Robot Arm #12",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Robot Cell 4",
+    "status": "Operational",
+    "healthScore": 92,
+    "lastMaintenanceDate": "2026-04-07"
+  },
+  {
+    "equipmentId": "EQ-035",
+    "name": "5-Axis CNC Spindle #12",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "Conveyor Belt Line 3",
+    "status": "Critical",
+    "healthScore": 54,
+    "lastMaintenanceDate": "2026-04-04"
+  },
+  {
+    "equipmentId": "EQ-036",
+    "name": "High Pressure Boiler #12",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "Foundry & Casting C",
+    "status": "Warning",
+    "healthScore": 66,
+    "lastMaintenanceDate": "2026-04-01"
+  },
+  {
+    "equipmentId": "EQ-037",
+    "name": "Rotary Screw Compressor #13",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Stamping Bay 3",
+    "status": "Operational",
+    "healthScore": 98,
+    "lastMaintenanceDate": "2026-03-29"
+  },
+  {
+    "equipmentId": "EQ-038",
+    "name": "Electric Forklift #13",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "Boiler Room B",
+    "status": "Operational",
+    "healthScore": 86,
+    "lastMaintenanceDate": "2026-03-26"
+  },
+  {
+    "equipmentId": "EQ-039",
+    "name": "HVAC Chilled Water Filter #13",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "HVAC Substation",
+    "status": "Operational",
+    "healthScore": 80,
+    "lastMaintenanceDate": "2026-03-23"
+  },
+  {
+    "equipmentId": "EQ-040",
+    "name": "Diesel Backup Generator #14",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Machining Zone 2",
+    "status": "Warning",
+    "healthScore": 71,
+    "lastMaintenanceDate": "2026-03-20"
+  },
+  {
+    "equipmentId": "EQ-041",
+    "name": "Injection Molding Press #14",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "CNC Milling Line B",
+    "status": "Operational",
+    "healthScore": 91,
+    "lastMaintenanceDate": "2026-03-17"
+  },
+  {
+    "equipmentId": "EQ-042",
+    "name": "Stamping Press Feed #14",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "Robotic Welding Bay",
+    "status": "Critical",
+    "healthScore": 42,
+    "lastMaintenanceDate": "2026-03-14"
+  },
+  {
+    "equipmentId": "EQ-043",
+    "name": "Welding Cell Power Unit #15",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Paint Shop A",
+    "status": "Operational",
+    "healthScore": 88,
+    "lastMaintenanceDate": "2026-03-11"
+  },
+  {
+    "equipmentId": "EQ-044",
+    "name": "Thermal Treatment Oven #15",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "Compressor House",
+    "status": "Warning",
+    "healthScore": 78,
+    "lastMaintenanceDate": "2026-03-08"
+  },
+  {
+    "equipmentId": "EQ-045",
+    "name": "Pneumatic Cylinder Station #15",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "Power Gen Facility",
+    "status": "Maintenance",
+    "healthScore": 80,
+    "lastMaintenanceDate": "2026-03-05"
+  },
+  {
+    "equipmentId": "EQ-046",
+    "name": "Conveyor Belt Motor #16",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Assembly Line 1",
+    "status": "Operational",
+    "healthScore": 88,
+    "lastMaintenanceDate": "2026-03-02"
+  },
+  {
+    "equipmentId": "EQ-047",
+    "name": "Hydraulic Pump Unit #16",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "Hydraulics Station 2",
+    "status": "Operational",
+    "healthScore": 94,
+    "lastMaintenanceDate": "2026-02-27"
+  },
+  {
+    "equipmentId": "EQ-048",
+    "name": "Bearing Assembly #16",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "Packaging Line 1",
+    "status": "Warning",
+    "healthScore": 69,
+    "lastMaintenanceDate": "2026-02-24"
+  },
+  {
+    "equipmentId": "EQ-049",
+    "name": "6-Axis Robot Arm #17",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Robot Cell 4",
+    "status": "Critical",
+    "healthScore": 57,
+    "lastMaintenanceDate": "2026-02-21"
+  },
+  {
+    "equipmentId": "EQ-050",
+    "name": "5-Axis CNC Spindle #17",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "Conveyor Belt Line 3",
+    "status": "Operational",
+    "healthScore": 85,
+    "lastMaintenanceDate": "2026-02-18"
+  },
+  {
+    "equipmentId": "EQ-051",
+    "name": "High Pressure Boiler #17",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "Foundry & Casting C",
+    "status": "Operational",
+    "healthScore": 82,
+    "lastMaintenanceDate": "2026-02-15"
+  },
+  {
+    "equipmentId": "EQ-052",
+    "name": "Rotary Screw Compressor #18",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Stamping Bay 3",
+    "status": "Warning",
+    "healthScore": 79,
+    "lastMaintenanceDate": "2026-02-12"
+  },
+  {
+    "equipmentId": "EQ-053",
+    "name": "Electric Forklift #18",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "Boiler Room B",
+    "status": "Operational",
+    "healthScore": 99,
+    "lastMaintenanceDate": "2026-02-09"
+  },
+  {
+    "equipmentId": "EQ-054",
+    "name": "HVAC Chilled Water Filter #18",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "HVAC Substation",
+    "status": "Maintenance",
+    "healthScore": 75,
+    "lastMaintenanceDate": "2026-02-06"
+  },
+  {
+    "equipmentId": "EQ-055",
+    "name": "Diesel Backup Generator #19",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Machining Zone 2",
+    "status": "Operational",
+    "healthScore": 94,
+    "lastMaintenanceDate": "2026-02-03"
+  },
+  {
+    "equipmentId": "EQ-056",
+    "name": "Injection Molding Press #19",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "CNC Milling Line B",
+    "status": "Critical",
+    "healthScore": 52,
+    "lastMaintenanceDate": "2026-01-31"
+  },
+  {
+    "equipmentId": "EQ-057",
+    "name": "Stamping Press Feed #19",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "Robotic Welding Bay",
+    "status": "Operational",
+    "healthScore": 81,
+    "lastMaintenanceDate": "2026-01-28"
+  },
+  {
+    "equipmentId": "EQ-058",
+    "name": "Welding Cell Power Unit #20",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Paint Shop A",
+    "status": "Operational",
+    "healthScore": 93,
+    "lastMaintenanceDate": "2026-01-25"
+  },
+  {
+    "equipmentId": "EQ-059",
+    "name": "Thermal Treatment Oven #20",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "Compressor House",
+    "status": "Operational",
+    "healthScore": 81,
+    "lastMaintenanceDate": "2026-01-22"
+  },
+  {
+    "equipmentId": "EQ-060",
+    "name": "Pneumatic Cylinder Station #20",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "Power Gen Facility",
+    "status": "Warning",
+    "healthScore": 78,
+    "lastMaintenanceDate": "2026-01-19"
+  },
+  {
+    "equipmentId": "EQ-061",
+    "name": "Conveyor Belt Motor #21",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Assembly Line 1",
+    "status": "Operational",
+    "healthScore": 95,
+    "lastMaintenanceDate": "2026-01-16"
+  },
+  {
+    "equipmentId": "EQ-062",
+    "name": "Hydraulic Pump Unit #21",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "Hydraulics Station 2",
+    "status": "Operational",
+    "healthScore": 92,
+    "lastMaintenanceDate": "2026-01-13"
+  },
+  {
+    "equipmentId": "EQ-063",
+    "name": "Bearing Assembly #21",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "Packaging Line 1",
+    "status": "Critical",
+    "healthScore": 42,
+    "lastMaintenanceDate": "2026-01-10"
+  },
+  {
+    "equipmentId": "EQ-064",
+    "name": "6-Axis Robot Arm #22",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Robot Cell 4",
+    "status": "Warning",
+    "healthScore": 66,
+    "lastMaintenanceDate": "2026-01-07"
+  },
+  {
+    "equipmentId": "EQ-065",
+    "name": "5-Axis CNC Spindle #22",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "Conveyor Belt Line 3",
+    "status": "Operational",
+    "healthScore": 96,
+    "lastMaintenanceDate": "2026-01-04"
+  },
+  {
+    "equipmentId": "EQ-066",
+    "name": "High Pressure Boiler #22",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "Foundry & Casting C",
+    "status": "Operational",
+    "healthScore": 82,
+    "lastMaintenanceDate": "2026-01-01"
+  },
+  {
+    "equipmentId": "EQ-067",
+    "name": "Rotary Screw Compressor #23",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Stamping Bay 3",
+    "status": "Operational",
+    "healthScore": 98,
+    "lastMaintenanceDate": "2025-12-29"
+  },
+  {
+    "equipmentId": "EQ-068",
+    "name": "Electric Forklift #23",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "Boiler Room B",
+    "status": "Warning",
+    "healthScore": 80,
+    "lastMaintenanceDate": "2025-12-26"
+  },
+  {
+    "equipmentId": "EQ-069",
+    "name": "HVAC Chilled Water Filter #23",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "HVAC Substation",
+    "status": "Operational",
+    "healthScore": 88,
+    "lastMaintenanceDate": "2025-12-23"
+  },
+  {
+    "equipmentId": "EQ-070",
+    "name": "Diesel Backup Generator #24",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Machining Zone 2",
+    "status": "Critical",
+    "healthScore": 51,
+    "lastMaintenanceDate": "2025-12-20"
+  },
+  {
+    "equipmentId": "EQ-071",
+    "name": "Injection Molding Press #24",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "CNC Milling Line B",
+    "status": "Operational",
+    "healthScore": 87,
+    "lastMaintenanceDate": "2025-12-17"
+  },
+  {
+    "equipmentId": "EQ-072",
+    "name": "Stamping Press Feed #24",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "Robotic Welding Bay",
+    "status": "Warning",
+    "healthScore": 79,
+    "lastMaintenanceDate": "2025-12-14"
+  },
+  {
+    "equipmentId": "EQ-073",
+    "name": "Welding Cell Power Unit #25",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Paint Shop A",
+    "status": "Operational",
+    "healthScore": 99,
+    "lastMaintenanceDate": "2025-12-11"
+  },
+  {
+    "equipmentId": "EQ-074",
+    "name": "Thermal Treatment Oven #25",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "Compressor House",
+    "status": "Operational",
+    "healthScore": 87,
+    "lastMaintenanceDate": "2025-12-08"
+  },
+  {
+    "equipmentId": "EQ-075",
+    "name": "Pneumatic Cylinder Station #25",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "Power Gen Facility",
+    "status": "Operational",
+    "healthScore": 97,
+    "lastMaintenanceDate": "2025-12-05"
+  },
+  {
+    "equipmentId": "EQ-076",
+    "name": "Conveyor Belt Motor #26",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Assembly Line 1",
+    "status": "Warning",
+    "healthScore": 78,
+    "lastMaintenanceDate": "2025-12-02"
+  },
+  {
+    "equipmentId": "EQ-077",
+    "name": "Hydraulic Pump Unit #26",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "Hydraulics Station 2",
+    "status": "Critical",
+    "healthScore": 44,
+    "lastMaintenanceDate": "2025-11-29"
+  },
+  {
+    "equipmentId": "EQ-078",
+    "name": "Bearing Assembly #26",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "Packaging Line 1",
+    "status": "Operational",
+    "healthScore": 83,
+    "lastMaintenanceDate": "2025-11-26"
+  },
+  {
+    "equipmentId": "EQ-079",
+    "name": "6-Axis Robot Arm #27",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Robot Cell 4",
+    "status": "Operational",
+    "healthScore": 85,
+    "lastMaintenanceDate": "2025-11-23"
+  },
+  {
+    "equipmentId": "EQ-080",
+    "name": "5-Axis CNC Spindle #27",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "Conveyor Belt Line 3",
+    "status": "Warning",
+    "healthScore": 79,
+    "lastMaintenanceDate": "2025-11-20"
+  },
+  {
+    "equipmentId": "EQ-081",
+    "name": "High Pressure Boiler #27",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "Foundry & Casting C",
+    "status": "Maintenance",
+    "healthScore": 79,
+    "lastMaintenanceDate": "2025-11-17"
+  },
+  {
+    "equipmentId": "EQ-082",
+    "name": "Rotary Screw Compressor #28",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Stamping Bay 3",
+    "status": "Operational",
+    "healthScore": 97,
+    "lastMaintenanceDate": "2025-11-14"
+  },
+  {
+    "equipmentId": "EQ-083",
+    "name": "Electric Forklift #28",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "Boiler Room B",
+    "status": "Operational",
+    "healthScore": 89,
+    "lastMaintenanceDate": "2025-11-11"
+  },
+  {
+    "equipmentId": "EQ-084",
+    "name": "HVAC Chilled Water Filter #28",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "HVAC Substation",
+    "status": "Critical",
+    "healthScore": 57,
+    "lastMaintenanceDate": "2025-11-08"
+  },
+  {
+    "equipmentId": "EQ-085",
+    "name": "Diesel Backup Generator #29",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Machining Zone 2",
+    "status": "Operational",
+    "healthScore": 94,
+    "lastMaintenanceDate": "2025-11-05"
+  },
+  {
+    "equipmentId": "EQ-086",
+    "name": "Injection Molding Press #29",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "CNC Milling Line B",
+    "status": "Operational",
+    "healthScore": 97,
+    "lastMaintenanceDate": "2025-11-02"
+  },
+  {
+    "equipmentId": "EQ-087",
+    "name": "Stamping Press Feed #29",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "Robotic Welding Bay",
+    "status": "Operational",
+    "healthScore": 83,
+    "lastMaintenanceDate": "2025-10-30"
+  },
+  {
+    "equipmentId": "EQ-088",
+    "name": "Welding Cell Power Unit #30",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Paint Shop A",
+    "status": "Warning",
+    "healthScore": 83,
+    "lastMaintenanceDate": "2025-10-27"
+  },
+  {
+    "equipmentId": "EQ-089",
+    "name": "Thermal Treatment Oven #30",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "Compressor House",
+    "status": "Operational",
+    "healthScore": 94,
+    "lastMaintenanceDate": "2025-10-24"
+  },
+  {
+    "equipmentId": "EQ-090",
+    "name": "Pneumatic Cylinder Station #30",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "Power Gen Facility",
+    "status": "Maintenance",
+    "healthScore": 78,
+    "lastMaintenanceDate": "2025-10-21"
+  },
+  {
+    "equipmentId": "EQ-091",
+    "name": "Conveyor Belt Motor #31",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Assembly Line 1",
+    "status": "Critical",
+    "healthScore": 57,
+    "lastMaintenanceDate": "2025-10-18"
+  },
+  {
+    "equipmentId": "EQ-092",
+    "name": "Hydraulic Pump Unit #31",
+    "category": "Hydraulics & Pumps",
+    "plant": "Plant B",
+    "location": "Hydraulics Station 2",
+    "status": "Warning",
+    "healthScore": 79,
+    "lastMaintenanceDate": "2025-10-15"
+  },
+  {
+    "equipmentId": "EQ-093",
+    "name": "Bearing Assembly #31",
+    "category": "CNC & Machining",
+    "plant": "Plant C",
+    "location": "Packaging Line 1",
+    "status": "Operational",
+    "healthScore": 95,
+    "lastMaintenanceDate": "2025-10-12"
+  },
+  {
+    "equipmentId": "EQ-094",
+    "name": "6-Axis Robot Arm #32",
+    "category": "Robotics & Automation",
+    "plant": "Plant A",
+    "location": "Robot Cell 4",
+    "status": "Operational",
+    "healthScore": 82,
+    "lastMaintenanceDate": "2025-10-09"
+  },
+  {
+    "equipmentId": "EQ-095",
+    "name": "5-Axis CNC Spindle #32",
+    "category": "Boilers & Pressure",
+    "plant": "Plant B",
+    "location": "Conveyor Belt Line 3",
+    "status": "Operational",
+    "healthScore": 99,
+    "lastMaintenanceDate": "2025-10-06"
+  },
+  {
+    "equipmentId": "EQ-096",
+    "name": "High Pressure Boiler #32",
+    "category": "Compressors",
+    "plant": "Plant C",
+    "location": "Foundry & Casting C",
+    "status": "Warning",
+    "healthScore": 68,
+    "lastMaintenanceDate": "2025-10-03"
+  },
+  {
+    "equipmentId": "EQ-097",
+    "name": "Rotary Screw Compressor #33",
+    "category": "Material Handling",
+    "plant": "Plant A",
+    "location": "Stamping Bay 3",
+    "status": "Operational",
+    "healthScore": 86,
+    "lastMaintenanceDate": "2025-09-30"
+  },
+  {
+    "equipmentId": "EQ-098",
+    "name": "Electric Forklift #33",
+    "category": "HVAC & Cooling",
+    "plant": "Plant B",
+    "location": "Boiler Room B",
+    "status": "Critical",
+    "healthScore": 50,
+    "lastMaintenanceDate": "2025-09-27"
+  },
+  {
+    "equipmentId": "EQ-099",
+    "name": "HVAC Chilled Water Filter #33",
+    "category": "Generators & Power",
+    "plant": "Plant C",
+    "location": "HVAC Substation",
+    "status": "Maintenance",
+    "healthScore": 87,
+    "lastMaintenanceDate": "2025-09-24"
+  },
+  {
+    "equipmentId": "EQ-100",
+    "name": "Diesel Backup Generator #34",
+    "category": "Motors & Conveyors",
+    "plant": "Plant A",
+    "location": "Machining Zone 2",
+    "status": "Warning",
+    "healthScore": 71,
+    "lastMaintenanceDate": "2025-09-21"
+  }
+]

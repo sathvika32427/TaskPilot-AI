@@ -1,0 +1,652 @@
+[
+  {
+    "logId": "LOG-5001",
+    "equipmentId": "EQ-003",
+    "equipmentName": "Bearing Assembly #1",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of V-Belt Set. Tested under full load condition.",
+    "date": "2026-07-19",
+    "engineer": "Marcus Vance",
+    "partsReplaced": [
+      "V-Belt Set",
+      "SKF Roller Bearing"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5002",
+    "equipmentId": "EQ-005",
+    "equipmentName": "5-Axis CNC Spindle #2",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Sealing O-Rings. Tested under full load condition.",
+    "date": "2026-07-18",
+    "engineer": "Elena Rostova",
+    "partsReplaced": [
+      "Sealing O-Rings",
+      "Servo Motor Encoder"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5003",
+    "equipmentId": "EQ-007",
+    "equipmentName": "Rotary Screw Compressor #3",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of SKF Roller Bearing. Tested under full load condition.",
+    "date": "2026-07-17",
+    "engineer": "Devon Miller",
+    "partsReplaced": [
+      "SKF Roller Bearing",
+      "Hydraulic Filter Cartridge"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5004",
+    "equipmentId": "EQ-009",
+    "equipmentName": "HVAC Chilled Water Filter #3",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Servo Motor Encoder. Tested under full load condition.",
+    "date": "2026-07-16",
+    "engineer": "Sarah Jenkins",
+    "partsReplaced": [
+      "Servo Motor Encoder",
+      "Pressure Sensor Valve"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5005",
+    "equipmentId": "EQ-011",
+    "equipmentName": "Injection Molding Press #4",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Hydraulic Filter Cartridge. Tested under full load condition.",
+    "date": "2026-07-15",
+    "engineer": "Vikram Patel",
+    "partsReplaced": [
+      "Hydraulic Filter Cartridge",
+      "Coolant Hose Assembly"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5006",
+    "equipmentId": "EQ-013",
+    "equipmentName": "Welding Cell Power Unit #5",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Pressure Sensor Valve. Tested under full load condition.",
+    "date": "2026-07-14",
+    "engineer": "Hans Weber",
+    "partsReplaced": [
+      "Pressure Sensor Valve",
+      "V-Belt Set"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5007",
+    "equipmentId": "EQ-015",
+    "equipmentName": "Pneumatic Cylinder Station #5",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Coolant Hose Assembly. Tested under full load condition.",
+    "date": "2026-07-13",
+    "engineer": "Chen Wei",
+    "partsReplaced": [
+      "Coolant Hose Assembly",
+      "Sealing O-Rings"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5008",
+    "equipmentId": "EQ-017",
+    "equipmentName": "Hydraulic Pump Unit #6",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of V-Belt Set. Tested under full load condition.",
+    "date": "2026-07-12",
+    "engineer": "Carlos Mendez",
+    "partsReplaced": [
+      "V-Belt Set",
+      "SKF Roller Bearing"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5009",
+    "equipmentId": "EQ-019",
+    "equipmentName": "6-Axis Robot Arm #7",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Sealing O-Rings. Tested under full load condition.",
+    "date": "2026-07-11",
+    "engineer": "Aisha Khan",
+    "partsReplaced": [
+      "Sealing O-Rings",
+      "Servo Motor Encoder"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5010",
+    "equipmentId": "EQ-021",
+    "equipmentName": "High Pressure Boiler #7",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of SKF Roller Bearing. Tested under full load condition.",
+    "date": "2026-07-10",
+    "engineer": "Liam O'Connor",
+    "partsReplaced": [
+      "SKF Roller Bearing",
+      "Hydraulic Filter Cartridge"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5011",
+    "equipmentId": "EQ-023",
+    "equipmentName": "Electric Forklift #8",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Servo Motor Encoder. Tested under full load condition.",
+    "date": "2026-07-09",
+    "engineer": "Kavita Rao",
+    "partsReplaced": [
+      "Servo Motor Encoder",
+      "Pressure Sensor Valve"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5012",
+    "equipmentId": "EQ-025",
+    "equipmentName": "Diesel Backup Generator #9",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Hydraulic Filter Cartridge. Tested under full load condition.",
+    "date": "2026-07-08",
+    "engineer": "Tariq Al-Mansoor",
+    "partsReplaced": [
+      "Hydraulic Filter Cartridge",
+      "Coolant Hose Assembly"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5013",
+    "equipmentId": "EQ-027",
+    "equipmentName": "Stamping Press Feed #9",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Pressure Sensor Valve. Tested under full load condition.",
+    "date": "2026-07-07",
+    "engineer": "Rachel Adams",
+    "partsReplaced": [
+      "Pressure Sensor Valve",
+      "V-Belt Set"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5014",
+    "equipmentId": "EQ-029",
+    "equipmentName": "Thermal Treatment Oven #10",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Coolant Hose Assembly. Tested under full load condition.",
+    "date": "2026-07-06",
+    "engineer": "Dmitri Volkov",
+    "partsReplaced": [
+      "Coolant Hose Assembly",
+      "Sealing O-Rings"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5015",
+    "equipmentId": "EQ-031",
+    "equipmentName": "Conveyor Belt Motor #11",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of V-Belt Set. Tested under full load condition.",
+    "date": "2026-07-05",
+    "engineer": "Sophie Martin",
+    "partsReplaced": [
+      "V-Belt Set",
+      "SKF Roller Bearing"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5016",
+    "equipmentId": "EQ-033",
+    "equipmentName": "Bearing Assembly #11",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Sealing O-Rings. Tested under full load condition.",
+    "date": "2026-07-04",
+    "engineer": "Marcus Vance",
+    "partsReplaced": [
+      "Sealing O-Rings",
+      "Servo Motor Encoder"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5017",
+    "equipmentId": "EQ-035",
+    "equipmentName": "5-Axis CNC Spindle #12",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of SKF Roller Bearing. Tested under full load condition.",
+    "date": "2026-07-03",
+    "engineer": "Elena Rostova",
+    "partsReplaced": [
+      "SKF Roller Bearing",
+      "Hydraulic Filter Cartridge"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5018",
+    "equipmentId": "EQ-037",
+    "equipmentName": "Rotary Screw Compressor #13",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Servo Motor Encoder. Tested under full load condition.",
+    "date": "2026-07-02",
+    "engineer": "Devon Miller",
+    "partsReplaced": [
+      "Servo Motor Encoder",
+      "Pressure Sensor Valve"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5019",
+    "equipmentId": "EQ-039",
+    "equipmentName": "HVAC Chilled Water Filter #13",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Hydraulic Filter Cartridge. Tested under full load condition.",
+    "date": "2026-07-01",
+    "engineer": "Sarah Jenkins",
+    "partsReplaced": [
+      "Hydraulic Filter Cartridge",
+      "Coolant Hose Assembly"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5020",
+    "equipmentId": "EQ-041",
+    "equipmentName": "Injection Molding Press #14",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Pressure Sensor Valve. Tested under full load condition.",
+    "date": "2026-06-30",
+    "engineer": "Vikram Patel",
+    "partsReplaced": [
+      "Pressure Sensor Valve",
+      "V-Belt Set"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5021",
+    "equipmentId": "EQ-043",
+    "equipmentName": "Welding Cell Power Unit #15",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Coolant Hose Assembly. Tested under full load condition.",
+    "date": "2026-06-29",
+    "engineer": "Hans Weber",
+    "partsReplaced": [
+      "Coolant Hose Assembly",
+      "Sealing O-Rings"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5022",
+    "equipmentId": "EQ-045",
+    "equipmentName": "Pneumatic Cylinder Station #15",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of V-Belt Set. Tested under full load condition.",
+    "date": "2026-06-28",
+    "engineer": "Chen Wei",
+    "partsReplaced": [
+      "V-Belt Set",
+      "SKF Roller Bearing"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5023",
+    "equipmentId": "EQ-047",
+    "equipmentName": "Hydraulic Pump Unit #16",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Sealing O-Rings. Tested under full load condition.",
+    "date": "2026-06-27",
+    "engineer": "Carlos Mendez",
+    "partsReplaced": [
+      "Sealing O-Rings",
+      "Servo Motor Encoder"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5024",
+    "equipmentId": "EQ-049",
+    "equipmentName": "6-Axis Robot Arm #17",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of SKF Roller Bearing. Tested under full load condition.",
+    "date": "2026-06-26",
+    "engineer": "Aisha Khan",
+    "partsReplaced": [
+      "SKF Roller Bearing",
+      "Hydraulic Filter Cartridge"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5025",
+    "equipmentId": "EQ-051",
+    "equipmentName": "High Pressure Boiler #17",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Servo Motor Encoder. Tested under full load condition.",
+    "date": "2026-06-25",
+    "engineer": "Liam O'Connor",
+    "partsReplaced": [
+      "Servo Motor Encoder",
+      "Pressure Sensor Valve"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5026",
+    "equipmentId": "EQ-053",
+    "equipmentName": "Electric Forklift #18",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Hydraulic Filter Cartridge. Tested under full load condition.",
+    "date": "2026-06-24",
+    "engineer": "Kavita Rao",
+    "partsReplaced": [
+      "Hydraulic Filter Cartridge",
+      "Coolant Hose Assembly"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5027",
+    "equipmentId": "EQ-055",
+    "equipmentName": "Diesel Backup Generator #19",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Pressure Sensor Valve. Tested under full load condition.",
+    "date": "2026-06-23",
+    "engineer": "Tariq Al-Mansoor",
+    "partsReplaced": [
+      "Pressure Sensor Valve",
+      "V-Belt Set"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5028",
+    "equipmentId": "EQ-057",
+    "equipmentName": "Stamping Press Feed #19",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Coolant Hose Assembly. Tested under full load condition.",
+    "date": "2026-06-22",
+    "engineer": "Rachel Adams",
+    "partsReplaced": [
+      "Coolant Hose Assembly",
+      "Sealing O-Rings"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5029",
+    "equipmentId": "EQ-059",
+    "equipmentName": "Thermal Treatment Oven #20",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of V-Belt Set. Tested under full load condition.",
+    "date": "2026-06-21",
+    "engineer": "Dmitri Volkov",
+    "partsReplaced": [
+      "V-Belt Set",
+      "SKF Roller Bearing"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5030",
+    "equipmentId": "EQ-061",
+    "equipmentName": "Conveyor Belt Motor #21",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Sealing O-Rings. Tested under full load condition.",
+    "date": "2026-06-20",
+    "engineer": "Sophie Martin",
+    "partsReplaced": [
+      "Sealing O-Rings",
+      "Servo Motor Encoder"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5031",
+    "equipmentId": "EQ-063",
+    "equipmentName": "Bearing Assembly #21",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of SKF Roller Bearing. Tested under full load condition.",
+    "date": "2026-06-19",
+    "engineer": "Marcus Vance",
+    "partsReplaced": [
+      "SKF Roller Bearing",
+      "Hydraulic Filter Cartridge"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5032",
+    "equipmentId": "EQ-065",
+    "equipmentName": "5-Axis CNC Spindle #22",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Servo Motor Encoder. Tested under full load condition.",
+    "date": "2026-06-18",
+    "engineer": "Elena Rostova",
+    "partsReplaced": [
+      "Servo Motor Encoder",
+      "Pressure Sensor Valve"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5033",
+    "equipmentId": "EQ-067",
+    "equipmentName": "Rotary Screw Compressor #23",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Hydraulic Filter Cartridge. Tested under full load condition.",
+    "date": "2026-06-17",
+    "engineer": "Devon Miller",
+    "partsReplaced": [
+      "Hydraulic Filter Cartridge",
+      "Coolant Hose Assembly"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5034",
+    "equipmentId": "EQ-069",
+    "equipmentName": "HVAC Chilled Water Filter #23",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Pressure Sensor Valve. Tested under full load condition.",
+    "date": "2026-06-16",
+    "engineer": "Sarah Jenkins",
+    "partsReplaced": [
+      "Pressure Sensor Valve",
+      "V-Belt Set"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5035",
+    "equipmentId": "EQ-071",
+    "equipmentName": "Injection Molding Press #24",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Coolant Hose Assembly. Tested under full load condition.",
+    "date": "2026-06-15",
+    "engineer": "Vikram Patel",
+    "partsReplaced": [
+      "Coolant Hose Assembly",
+      "Sealing O-Rings"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5036",
+    "equipmentId": "EQ-073",
+    "equipmentName": "Welding Cell Power Unit #25",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of V-Belt Set. Tested under full load condition.",
+    "date": "2026-06-14",
+    "engineer": "Hans Weber",
+    "partsReplaced": [
+      "V-Belt Set",
+      "SKF Roller Bearing"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5037",
+    "equipmentId": "EQ-075",
+    "equipmentName": "Pneumatic Cylinder Station #25",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Sealing O-Rings. Tested under full load condition.",
+    "date": "2026-06-13",
+    "engineer": "Chen Wei",
+    "partsReplaced": [
+      "Sealing O-Rings",
+      "Servo Motor Encoder"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5038",
+    "equipmentId": "EQ-077",
+    "equipmentName": "Hydraulic Pump Unit #26",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of SKF Roller Bearing. Tested under full load condition.",
+    "date": "2026-06-12",
+    "engineer": "Carlos Mendez",
+    "partsReplaced": [
+      "SKF Roller Bearing",
+      "Hydraulic Filter Cartridge"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5039",
+    "equipmentId": "EQ-079",
+    "equipmentName": "6-Axis Robot Arm #27",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Servo Motor Encoder. Tested under full load condition.",
+    "date": "2026-06-11",
+    "engineer": "Aisha Khan",
+    "partsReplaced": [
+      "Servo Motor Encoder",
+      "Pressure Sensor Valve"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5040",
+    "equipmentId": "EQ-081",
+    "equipmentName": "High Pressure Boiler #27",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Hydraulic Filter Cartridge. Tested under full load condition.",
+    "date": "2026-06-10",
+    "engineer": "Liam O'Connor",
+    "partsReplaced": [
+      "Hydraulic Filter Cartridge",
+      "Coolant Hose Assembly"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5041",
+    "equipmentId": "EQ-083",
+    "equipmentName": "Electric Forklift #28",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Pressure Sensor Valve. Tested under full load condition.",
+    "date": "2026-06-09",
+    "engineer": "Kavita Rao",
+    "partsReplaced": [
+      "Pressure Sensor Valve",
+      "V-Belt Set"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5042",
+    "equipmentId": "EQ-085",
+    "equipmentName": "Diesel Backup Generator #29",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Coolant Hose Assembly. Tested under full load condition.",
+    "date": "2026-06-08",
+    "engineer": "Tariq Al-Mansoor",
+    "partsReplaced": [
+      "Coolant Hose Assembly",
+      "Sealing O-Rings"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5043",
+    "equipmentId": "EQ-087",
+    "equipmentName": "Stamping Press Feed #29",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of V-Belt Set. Tested under full load condition.",
+    "date": "2026-06-07",
+    "engineer": "Rachel Adams",
+    "partsReplaced": [
+      "V-Belt Set",
+      "SKF Roller Bearing"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5044",
+    "equipmentId": "EQ-089",
+    "equipmentName": "Thermal Treatment Oven #30",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Sealing O-Rings. Tested under full load condition.",
+    "date": "2026-06-06",
+    "engineer": "Dmitri Volkov",
+    "partsReplaced": [
+      "Sealing O-Rings",
+      "Servo Motor Encoder"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5045",
+    "equipmentId": "EQ-091",
+    "equipmentName": "Conveyor Belt Motor #31",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of SKF Roller Bearing. Tested under full load condition.",
+    "date": "2026-06-05",
+    "engineer": "Sophie Martin",
+    "partsReplaced": [
+      "SKF Roller Bearing",
+      "Hydraulic Filter Cartridge"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5046",
+    "equipmentId": "EQ-093",
+    "equipmentName": "Bearing Assembly #31",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Servo Motor Encoder. Tested under full load condition.",
+    "date": "2026-06-04",
+    "engineer": "Marcus Vance",
+    "partsReplaced": [
+      "Servo Motor Encoder",
+      "Pressure Sensor Valve"
+    ],
+    "durationHours": 2.5
+  },
+  {
+    "logId": "LOG-5047",
+    "equipmentId": "EQ-095",
+    "equipmentName": "5-Axis CNC Spindle #32",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Hydraulic Filter Cartridge. Tested under full load condition.",
+    "date": "2026-06-03",
+    "engineer": "Elena Rostova",
+    "partsReplaced": [
+      "Hydraulic Filter Cartridge",
+      "Coolant Hose Assembly"
+    ],
+    "durationHours": 3
+  },
+  {
+    "logId": "LOG-5048",
+    "equipmentId": "EQ-097",
+    "equipmentName": "Rotary Screw Compressor #33",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Pressure Sensor Valve. Tested under full load condition.",
+    "date": "2026-06-02",
+    "engineer": "Devon Miller",
+    "partsReplaced": [
+      "Pressure Sensor Valve",
+      "V-Belt Set"
+    ],
+    "durationHours": 1.5
+  },
+  {
+    "logId": "LOG-5049",
+    "equipmentId": "EQ-099",
+    "equipmentName": "HVAC Chilled Water Filter #33",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of Coolant Hose Assembly. Tested under full load condition.",
+    "date": "2026-06-01",
+    "engineer": "Sarah Jenkins",
+    "partsReplaced": [
+      "Coolant Hose Assembly",
+      "Sealing O-Rings"
+    ],
+    "durationHours": 2
+  },
+  {
+    "logId": "LOG-5050",
+    "equipmentId": "EQ-001",
+    "equipmentName": "Conveyor Belt Motor #1",
+    "completedWork": "Completed 250-hr inspection, lubrication, and replacement of V-Belt Set. Tested under full load condition.",
+    "date": "2026-05-31",
+    "engineer": "Vikram Patel",
+    "partsReplaced": [
+      "V-Belt Set",
+      "SKF Roller Bearing"
+    ],
+    "durationHours": 2.5
+  }
+]
